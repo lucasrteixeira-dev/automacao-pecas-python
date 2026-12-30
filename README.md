@@ -27,8 +27,8 @@ Protótipo em **Python** (terminal) que automatiza a inspeção de qualidade de 
 1. Instale o **Python 3.8 ou superior** (https://www.python.org/downloads/). No Windows, marque **"Add Python to PATH"** durante a instalação.
 2. Baixe este repositório (botão **Code → Download ZIP**) e extraia, ou clone:
    ```bash
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-   cd NOME-DO-REPOSITORIO
+   git clone https://github.com/lucasrteixeira-dev/automacao-pecas-python.git
+   cd automacao-pecas-python
    ```
 3. No terminal, dentro da pasta do projeto, execute:
    ```bash
