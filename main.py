@@ -9,6 +9,7 @@ Sistema em terminal que:
   - gera relatório consolidado.
 """
 
+import math
 import unicodedata
 
 # ----------------------------------------------------------------------
@@ -66,9 +67,10 @@ def ler_numero_positivo(mensagem):
         try:
             valor = float(entrada)
         except ValueError:
+            valor = math.nan
+        if not math.isfinite(valor):
             print("  [ERRO] Digite um número válido (ex.: 100 ou 98,5).")
-            continue
-        if valor <= 0:
+        elif valor <= 0:
             print("  [ERRO] O valor deve ser maior que zero.")
         else:
             return valor
@@ -130,12 +132,6 @@ def organizar_caixas():
                 caixas_fechadas.append(caixa_aberta)
                 caixa_aberta = []
     return caixas_fechadas, caixa_aberta
-
-
-def contar_caixas_usadas():
-    """Caixas usadas = fechadas + a caixa aberta (se tiver ao menos uma peça)."""
-    fechadas, aberta = organizar_caixas()
-    return len(fechadas) + (1 if aberta else 0)
 
 
 # ----------------------------------------------------------------------

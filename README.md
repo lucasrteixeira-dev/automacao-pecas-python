@@ -24,6 +24,36 @@ python main.py
 
 A opção 6 do menu carrega 12 peças de exemplo.
 
+## Exemplo de relatório
+
+Trecho da opção 5 depois de carregar os exemplos:
+
+```text
+Total de peças cadastradas : 12
+Total de peças aprovadas   : 8
+Total de peças reprovadas  : 4
+Taxa de aprovação          : 66,7%
+
+--- Motivos de reprovação ---
+  2x Peso fora da faixa (95g a 105g)
+  2x Cor inválida (aceitas: azul ou verde)
+  2x Comprimento fora da faixa (10cm a 20cm)
+  (uma peça pode ter mais de um motivo)
+
+--- Caixas ---
+Caixas fechadas            : 0
+Peças na caixa em aberto   : 8
+Total de caixas utilizadas : 1
+```
+
+## Testes
+
+```bash
+python -m unittest
+```
+
+Cobrem os limites de peso e comprimento e a leitura de números.
+
 ## O que o código trata
 
 - Validação de entrada: ID repetido, número inválido e vírgula decimal.
